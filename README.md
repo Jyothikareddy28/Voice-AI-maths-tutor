@@ -1,5 +1,7 @@
 # AI Math Tutor (CBSE Grades 6–10)
 
+**Credit:** Based on [Voice-AI-maths-tutor](https://github.com/vamshi494/Voice-AI-maths-tutor) by vamshi494 (Apache 2.0). My own changes will be listed here as I add them.
+
 An intelligent, real-time multimodal AI Math Tutor tailored for CBSE curriculum. Features voice-driven interaction, dual-lane turn planning, dynamic whiteboard rendering, diagram generation, handwritten pen math, step-by-step Socratic teaching, and interactive doubt clearing.
 
 > **How it works (Zero-Hallucination Multi-LLM Pipeline):** Instead of asking a single model to speak and draw simultaneously (which leads to visual hallucinations), responsibilities are strictly split across specialized agents: **one LLM plans** the pedagogical strategy, **another compiles & validates** geometric diagrams deterministically into verified canvas primitives, and **another teaches** step-by-step with synchronized voice and whiteboard writing.
